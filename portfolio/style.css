@@ -51,12 +51,12 @@ body {
     text-decoration: none;
     color: #2b2b2b;
     font-weight: 600;
-    margin-bottom: -48px;
+    margin-bottom: -68px;
     transition: all 0.4s ease;
 }
 
 .butter-img {
-    width: 60px;
+    width: 80px;
     height: auto;
     transition: opacity 0.3s ease, transform 0.3s ease;
 }
@@ -88,16 +88,12 @@ body {
     transform: scale(1);
 }
 
-.stack:hover {
-    gap: 1.5rem;
-}
-
 .pancake {
     position: relative;
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-top: -65px;
+    margin-top: -95px;
     transition: margin-top 0.5s ease;
 }
 
@@ -128,21 +124,13 @@ body {
 }
 
 .stack:hover .pancake:not(.layer-1) {
-    margin-top: 12px;
+    margin-top: -15px;
 }
 
 .stack:hover .layer-content {
     opacity: 1;
     transform: translateY(0);
     pointer-events: auto;
-}
-
-.pancake ul {
-    opacity: 0;
-}
-
-.pancake ul:hover {
-    opacity: 1;
 }
 
 .work-section {
