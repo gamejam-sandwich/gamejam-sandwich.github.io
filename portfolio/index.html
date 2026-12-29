@@ -10,54 +10,96 @@
     <button class="home">MEREDITH LO</button>
     <div class="big">
         <!-- HERO SECTION (skills & resume like https://swkang73.github.io)-->
-        <strong>Fullstack dev with a full stack of skills</strong>
-        <div class="stack">
-            <div class="pancake">
-                <img class="pancake-img" src="../visuals/penceke.png" width="100" height="50">
-                <ul>
-                    <b>skills</b>
-                    <li>[coding languages]</li>
-                    <li>[adaptability stuff]</li>
-                    <li>[leadership and comms stuff]</li>
-                    <li>[writing stuff]</li>
-                </ul>
-            </div>
-            <div class="pancake">
-                <img class="pancake-img" src="../visuals/penceke.png" width="100" height="50">
-                <ul>
-                    <b>tools</b>
-                    <li>[app icons (vs, docker, typical work stuff)]</li>
-                    <li>[ai icons]</li>
-                    <li>[less important icons (google suite, etc)]</li>
-                </ul>
-            </div>
-            <div class="pancake">
-                <img class="pancake-img" src="../visuals/penceke.png" width="100" height="50">
-                <ul>
-                    <b>interests</b>
-                    <li>language</li>
-                    <li>embeddings</li>
-                    <li>meaning</li>
-                    <li>writing</li>
-                </ul>
-            </div>
-            <button>my resume</button>
+        <section class="hero">
+            <strong>Fullstack dev with a full stack of skills</strong>
+
+            <div class="stack">
+                <!-- Butter(resume)-->
+                <a href="resume.pdf" target="_blank" class="butter-btn">
+                    <img src="../visuals/buttah.png" alt="butter" class="butter-img">
+                    <span class="resume-label">resume</span>
+                </a>
+
+                <!-- Stack of pancakes-->
+                <div class="pancake">
+                    <img class="pancake-img" src="../visuals/penceke.png" alt="pancake">
+                </div>
+                <div class="pancake">
+                    <img class="pancake-img" src="../visuals/penceke.png" alt="pancake">
+                    <ul class="layer-content">
+                        <b>skills</b>
+                        <li>[coding languages]</li>
+                        <li>[adaptability, leadership]</li>
+                        <li>[writing, comms]</li>
+                    </ul>
+                </div>
+                <div class="pancake">
+                    <img class="pancake-img" src="../visuals/penceke.png" alt="pancake">
+                    <ul class="layer-content">
+                        <b>tools</b>
+                        <li>[app icons (vs, docker, typical work stuff)]</li>
+                        <li>[ai icons]</li>
+                        <li>[less important icons (google suite, etc)]</li>
+                    </ul>
+                </div>
+                <div class="pancake">
+                    <img class="pancake-img" src="../visuals/penceke.png" alt="pancake">
+                    <ul class="layer-content">
+                        <b>interests</b>
+                        <li>language</li>
+                        <li>embeddings</li>
+                        <li>meaning</li>
+                        <li>writing</li>
+                    </ul>
+                </div>
+            </section>
         </div>
+
         <!-- WORK EXPERIENCE SECTION-->
-        <div>
-            <strong class="label">work</strong> <!-- Splits into noun and verb like a syntax tree-->
-            <span class="label">noun</span> <!-- See https://mayanigrin.com for projects layout-->
-            <p>Experience my work</p>
-            <span class="label">verb </span>
-            <p>My work experience</p>
-        </div>
+        <section class="work-section">
+            <div class="root">work</div>
+            <!-- Branches-->
+            <div class="lines">
+                <div class="b-left"></div>
+                <div class="b-right"></div>
+            </div>
+
+            <!-- Splits into noun and verb like a syntax tree-->
+            <div class="nodes">
+                <button class="node-btn active" data-target="noun-content">
+                    <span class="pos-tag">noun</span>
+                    <small>Experience my work</small>
+                    <!-- See https://mayanigrin.com for projects layout-->
+                </button>
+                <button class="node-btn" data-target="verb-content">
+                    <span class="pos-tag">verb</span>
+                    <small>My work experience</small>
+                </button>
+            </div>
+
+            <div class="stem"></div>
+
+            <div class="display">
+                <div id="noun-content" class="branch-panel active">
+                    <div class="card">Project 1</div>
+                    <div class="card">Project 2</div>
+                    <div class="card">Project 3</div>
+                </div>
+                <div id="verb-content" class="branch-panel">
+                    <div class="card">Role</div>
+                    <div class="card">Role</div>
+                </div>
+            </div>
+        </section>
+
         <!-- ABOUT/CONNECT SECTION-->
-         <div>
-            <img src="../visuals/chef_me.png" width="200">
+        <section class="about">
+            <img class="headshot" src="../visuals/chef_me.png" width="200" alt="Meredith">
+            <strong>ABOUT THE CHEF</strong>
             <p>I'm Meredith yippee dippee doo</p>
-            <button>email me</button>
-         </div>
-        <footer>github linkedin instagram</footer>
+            <button class="email-btn">email me</button>
+            <footer>github &bull; linkedin &bull; instagram</footer>
+        </section>
     </div>
     <script src="script.js"></script>
 </body>
