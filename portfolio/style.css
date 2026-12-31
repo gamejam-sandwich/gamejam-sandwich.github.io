@@ -94,7 +94,8 @@ body {
     justify-content: center;
     align-items: center;
     margin-top: -95px;
-    transition: margin-top 0.5s ease;
+    transition: margin-top 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .layer-1 { margin-top: 0; z-index: 4; }
@@ -123,8 +124,23 @@ body {
     pointer-events: none;
 }
 
-.stack:hover .pancake:not(.layer-1) {
-    margin-top: -15px;
+.stack:hover .layer-1 {
+    transform: scale(1.14) rotate(45deg);
+}
+
+.stack:hover .layer-2 {
+    margin-top: -8px;
+    transform: scale(1.06) rotate(50deg);
+}
+
+.stack:hover .layer-3 {
+    margin-top: -8px;
+    transform: scale(0.98) rotate(-35deg);
+}
+
+.stack:hover .layer-4 {
+    margin-top: -8px;
+    transform: scale(0.92) rotate(12deg);
 }
 
 .stack:hover .layer-content {
